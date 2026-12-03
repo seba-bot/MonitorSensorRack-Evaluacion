@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "204663418891",
+    "project_id": "sensor-rack-iot",
+    "storage_bucket": "sensor-rack-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204663418891:android:67fbfa81837371f3b8d70e",
+        "android_client_info": {
+          "package_name": "cl.miguelmena.sensorrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "204663418891-uvs2mccelqi2qt0rhgm5l6ji3etgc6mr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "cl.miguelmena.sensorrack",
+            "certificate_hash": "9e531ac0c6a38358962979be73f21bbd64dc0b76"
+          }
+        },
+        {
+          "client_id": "204663418891-g70t9re7o84jflfsitlo0iir1su4lhfo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHn_rggkOjNPgcaYaLRRImXbXxgVQfCFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "204663418891-g70t9re7o84jflfsitlo0iir1su4lhfo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
